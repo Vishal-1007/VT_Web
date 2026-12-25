@@ -16,6 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="hero-scene.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -26,9 +27,16 @@
           <path d="M19 4h22L26 27H14l13-18h-8V4Z" fill="#45b7ff" />
           <path d="m18 29 5-7h13l-5 7H18Z" fill="#197cff" />
         </svg>
-        <span class="brand-type"><strong>VYNTRIX</strong><small>TECHNOLOGIES</small></span>
+        <span class="brand-type"
+          ><strong>VYNTRIX</strong><small>TECHNOLOGIES</small></span
+        >
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
         <span></span><span></span><span class="sr-only">Toggle navigation</span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
@@ -40,52 +48,79 @@
         <a href="#contact">Careers</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="button button-small header-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+      <a class="button button-small header-cta" href="#contact"
+        >Start a project <span aria-hidden="true">↗</span></a
+      >
     </header>
 
     <main>
       <section class="hero page-width" id="home">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> Building the future of digital innovation</p>
-          <h1>Engineering smart solutions. Building <span>stronger futures.</span></h1>
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> Building the future of digital
+            innovation
+          </p>
+          <h1>
+            Engineering smart solutions. Building <span>stronger futures.</span>
+          </h1>
           <p class="hero-description">
-            Vyntrix Technologies delivers powerful web, software, and product solutions that help
-            businesses automate, scale, and grow in a digital world.
+            Vyntrix Technologies delivers powerful web, software, and product
+            solutions that help businesses automate, scale, and grow in a
+            digital world.
           </p>
           <div class="hero-actions">
-            <a class="button" href="#contact">Build with us <span aria-hidden="true">→</span></a>
-            <a class="button button-quiet" href="#products">Explore our work <span aria-hidden="true">↗</span></a>
+            <a class="button" href="#contact"
+              >Build with us <span aria-hidden="true">→</span></a
+            >
+            <a class="button button-quiet" href="#products"
+              >Explore our work <span aria-hidden="true">↗</span></a
+            >
           </div>
-          <div class="hero-proof"><span class="proof-dot"></span> A thoughtful technology partner, from idea to impact</div>
+          <div class="hero-proof">
+            <span class="proof-dot"></span> A thoughtful technology partner,
+            from idea to impact
+          </div>
         </div>
 
         <div class="hero-visual">
-          <div class="cube-platform" aria-hidden="true"></div>
-          <div class="cube-orbits" aria-hidden="true">
-            <div class="cube-orbit orbit-one"></div>
-            <div class="cube-orbit orbit-two"></div>
-            <div class="cube-orbit orbit-three"></div>
+          <canvas
+            class="hero-canvas"
+            id="hero-canvas"
+            role="img"
+            aria-label="Interactive 3D cube cluster spinning above a glowing platform"
+          ></canvas>
+          <div class="scene-label label-web floating-label">
+            <span></span> Web solutions
           </div>
-          <div class="cube-anchor">
-            <div class="cube-float">
-              <div class="cube-rotation">
-                <div class="cube-cluster" id="cube-cluster" aria-label="Animated 3D blue cube cluster"></div>
-              </div>
-            </div>
+          <div class="scene-label label-enterprise floating-label">
+            <span></span> Enterprise systems
           </div>
-          <div class="cube-particles" id="cube-particles" aria-hidden="true"></div>
-          <div class="scene-label label-web floating-label"><span></span> Web solutions</div>
-          <div class="scene-label label-enterprise floating-label"><span></span> Enterprise systems</div>
-          <div class="scene-label label-ai floating-label"><span></span> AI integration</div>
-          <div class="scene-label label-cloud floating-label"><span></span> Cloud systems</div>
+          <div class="scene-label label-ai floating-label">
+            <span></span> AI integration
+          </div>
+          <div class="scene-label label-cloud floating-label">
+            <span></span> Cloud systems
+          </div>
         </div>
       </section>
 
       <section class="stats page-width" aria-label="Company highlights">
-        <div class="stat"><span class="stat-icon">↗</span><strong>10+</strong><small>Projects delivered</small></div>
-        <div class="stat"><span class="stat-icon">♡</span><strong>99%</strong><small>Client satisfaction</small></div>
-        <div class="stat"><span class="stat-icon">◷</span><strong>24/7</strong><small>Support available</small></div>
-        <div class="stat"><span class="stat-icon">∞</span><strong>∞</strong><small>Ideas, in motion</small></div>
+        <div class="stat">
+          <span class="stat-icon">↗</span><strong>10+</strong
+          ><small>Projects delivered</small>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">♡</span><strong>99%</strong
+          ><small>Client satisfaction</small>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">◷</span><strong>24/7</strong
+          ><small>Support available</small>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">∞</span><strong>∞</strong
+          ><small>Ideas, in motion</small>
+        </div>
       </section>
 
       <section class="section page-width" id="services">
@@ -94,14 +129,79 @@
           <h2>Powerful solutions for<br />modern businesses</h2>
         </div>
         <div class="service-grid">
-          <article class="service-card"><span class="service-icon">&lt;/&gt;</span><h3>Custom software<br />development</h3><p>Purpose-built software to match your unique business processes and goals.</p><a href="#contact" aria-label="Learn about custom software">↗</a></article>
-          <article class="service-card"><span class="service-icon">▤</span><h3>Website<br />development</h3><p>Responsive, fast, and modern websites that build a strong digital presence.</p><a href="#contact" aria-label="Learn about website development">↗</a></article>
-          <article class="service-card"><span class="service-icon">▯</span><h3>Web &amp; mobile<br />applications</h3><p>Scalable, high-performance applications for web and mobile platforms.</p><a href="#contact" aria-label="Learn about applications">↗</a></article>
-          <article class="service-card"><span class="service-icon">▱</span><h3>Business management<br />systems</h3><p>Complete ERP, CRM, and workflow systems to manage your business.</p><a href="#contact" aria-label="Learn about business systems">↗</a></article>
-          <article class="service-card"><span class="service-icon">▣</span><h3>Billing &amp; invoice<br />systems</h3><p>Smart billing that automates invoices, payments, and financial workflows.</p><a href="#contact" aria-label="Learn about billing systems">↗</a></article>
-          <article class="service-card"><span class="service-icon">⌗</span><h3>QR-based<br />solutions</h3><p>Custom QR experiences for menus, payments, information sharing, and more.</p><a href="#contact" aria-label="Learn about QR solutions">↗</a></article>
-          <article class="service-card"><span class="service-icon">✳</span><h3>AI integration<br />&amp; automation</h3><p>Intelligence built into your systems with AI tools and process automation.</p><a href="#contact" aria-label="Learn about AI integration">↗</a></article>
-          <article class="service-card"><span class="service-icon">☁</span><h3>Cloud solutions<br />&amp; DevOps</h3><p>Secure, scalable infrastructure with CI/CD and deployment automation.</p><a href="#contact" aria-label="Learn about cloud solutions">↗</a></article>
+          <article class="service-card">
+            <span class="service-icon">&lt;/&gt;</span>
+            <h3>Custom software<br />development</h3>
+            <p>
+              Purpose-built software to match your unique business processes and
+              goals.
+            </p>
+            <a href="#contact" aria-label="Learn about custom software">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">▤</span>
+            <h3>Website<br />development</h3>
+            <p>
+              Responsive, fast, and modern websites that build a strong digital
+              presence.
+            </p>
+            <a href="#contact" aria-label="Learn about website development"
+              >↗</a
+            >
+          </article>
+          <article class="service-card">
+            <span class="service-icon">▯</span>
+            <h3>Web &amp; mobile<br />applications</h3>
+            <p>
+              Scalable, high-performance applications for web and mobile
+              platforms.
+            </p>
+            <a href="#contact" aria-label="Learn about applications">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">▱</span>
+            <h3>Business management<br />systems</h3>
+            <p>
+              Complete ERP, CRM, and workflow systems to manage your business.
+            </p>
+            <a href="#contact" aria-label="Learn about business systems">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">▣</span>
+            <h3>Billing &amp; invoice<br />systems</h3>
+            <p>
+              Smart billing that automates invoices, payments, and financial
+              workflows.
+            </p>
+            <a href="#contact" aria-label="Learn about billing systems">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">⌗</span>
+            <h3>QR-based<br />solutions</h3>
+            <p>
+              Custom QR experiences for menus, payments, information sharing,
+              and more.
+            </p>
+            <a href="#contact" aria-label="Learn about QR solutions">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">✳</span>
+            <h3>AI integration<br />&amp; automation</h3>
+            <p>
+              Intelligence built into your systems with AI tools and process
+              automation.
+            </p>
+            <a href="#contact" aria-label="Learn about AI integration">↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">☁</span>
+            <h3>Cloud solutions<br />&amp; DevOps</h3>
+            <p>
+              Secure, scalable infrastructure with CI/CD and deployment
+              automation.
+            </p>
+            <a href="#contact" aria-label="Learn about cloud solutions">↗</a>
+          </article>
         </div>
       </section>
 
@@ -116,30 +216,87 @@
               <p class="product-kicker">Featured platform</p>
               <h3>DevConnect <span class="tag">Featured</span></h3>
               <p class="product-subtitle">AI-powered developer platform</p>
-              <p>A next-generation platform helping developers prepare, connect, and grow their careers with AI assistance.</p>
-              <ul><li>AI code review</li><li>Mock interviews</li><li>Developer roadmaps</li><li>Community learning</li></ul>
-              <a class="button" href="#contact">Explore DevConnect <span aria-hidden="true">→</span></a>
+              <p>
+                A next-generation platform helping developers prepare, connect,
+                and grow their careers with AI assistance.
+              </p>
+              <ul>
+                <li>AI code review</li>
+                <li>Mock interviews</li>
+                <li>Developer roadmaps</li>
+                <li>Community learning</li>
+              </ul>
+              <a class="button" href="#contact"
+                >Explore DevConnect <span aria-hidden="true">→</span></a
+              >
             </div>
-            <div class="dashboard-preview" aria-label="Illustration of the DevConnect dashboard">
-              <div class="dashboard-top"><span class="mini-brand">✳ DevConnect</span><span>◉　◌　●</span></div>
-              <div class="dashboard-greeting">Welcome back, Developer. <span>✦</span></div>
-              <div class="dashboard-banner">Your next opportunity starts here</div>
-              <div class="dashboard-metrics"><span><b>75</b><small>Skills</small></span><span><b>24</b><small>Projects</small></span><span><b>90%</b><small>Profile</small></span></div>
-              <div class="dashboard-progress"><span></span><span></span><span></span></div>
-              <div class="dashboard-cards"><span>◈　 System Design</span><span>▣　 Frontend Skills</span><span>⌘　 Code Practice</span></div>
+            <div
+              class="dashboard-preview"
+              aria-label="Illustration of the DevConnect dashboard"
+            >
+              <div class="dashboard-top">
+                <span class="mini-brand">✳ DevConnect</span><span>◉　◌　●</span>
+              </div>
+              <div class="dashboard-greeting">
+                Welcome back, Developer. <span>✦</span>
+              </div>
+              <div class="dashboard-banner">
+                Your next opportunity starts here
+              </div>
+              <div class="dashboard-metrics">
+                <span><b>75</b><small>Skills</small></span
+                ><span><b>24</b><small>Projects</small></span
+                ><span><b>90%</b><small>Profile</small></span>
+              </div>
+              <div class="dashboard-progress">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="dashboard-cards">
+                <span>◈　 System Design</span><span>▣　 Frontend Skills</span
+                ><span>⌘　 Code Practice</span>
+              </div>
             </div>
           </article>
           <div class="coming-soon">
-            <article class="coming-card"><span class="coming-icon purple">✳</span><div><small>Coming soon</small><h3>Vyntrix AI</h3><p>An AI assistant for businesses and teams.</p></div></article>
-            <article class="coming-card"><span class="coming-icon blue">☁</span><div><small>Coming soon</small><h3>Vyntrix Cloud</h3><p>A cloud platform for scalable apps and infrastructure.</p></div></article>
-            <article class="coming-card"><span class="coming-icon green">▣</span><div><small>Coming soon</small><h3>Vyntrix CRM</h3><p>A powerful CRM to manage leads and customers.</p></div></article>
+            <article class="coming-card">
+              <span class="coming-icon purple">✳</span>
+              <div>
+                <small>Coming soon</small>
+                <h3>Vyntrix AI</h3>
+                <p>An AI assistant for businesses and teams.</p>
+              </div>
+            </article>
+            <article class="coming-card">
+              <span class="coming-icon blue">☁</span>
+              <div>
+                <small>Coming soon</small>
+                <h3>Vyntrix Cloud</h3>
+                <p>A cloud platform for scalable apps and infrastructure.</p>
+              </div>
+            </article>
+            <article class="coming-card">
+              <span class="coming-icon green">▣</span>
+              <div>
+                <small>Coming soon</small>
+                <h3>Vyntrix CRM</h3>
+                <p>A powerful CRM to manage leads and customers.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="tech-strip page-width" aria-label="Technologies we work with">
+      <section
+        class="tech-strip page-width"
+        aria-label="Technologies we work with"
+      >
         <p class="eyebrow">Technologies we work with</p>
-        <div class="tech-list"><span>⚛ React</span><span>N. Next.js</span><span>TS TypeScript</span><span>⬡ Node.js</span><span>♨ Java</span><span>◈ Spring Boot</span><span>aws AWS</span><span>◉ Docker</span><span>▤ PostgreSQL</span><span>◉ MongoDB</span></div>
+        <div class="tech-list">
+          <span>⚛ React</span><span>N. Next.js</span><span>TS TypeScript</span
+          ><span>⬡ Node.js</span><span>♨ Java</span><span>◈ Spring Boot</span
+          ><span>aws AWS</span><span>◉ Docker</span><span>▤ PostgreSQL</span
+          ><span>◉ MongoDB</span>
+        </div>
       </section>
 
       <section class="section page-width" id="industries">
@@ -148,7 +305,13 @@
           <h2>Solutions for every <span>industry</span></h2>
         </div>
         <div class="industry-grid">
-          <div class="industry-card"><span>♡</span>Healthcare</div><div class="industry-card"><span>◇</span>Education</div><div class="industry-card"><span>▱</span>E-commerce</div><div class="industry-card"><span>↗</span>Startups</div><div class="industry-card"><span>♧</span>Restaurants</div><div class="industry-card"><span>⌂</span>Finance</div><div class="industry-card"><span>▦</span>Enterprise</div>
+          <div class="industry-card"><span>♡</span>Healthcare</div>
+          <div class="industry-card"><span>◇</span>Education</div>
+          <div class="industry-card"><span>▱</span>E-commerce</div>
+          <div class="industry-card"><span>↗</span>Startups</div>
+          <div class="industry-card"><span>♧</span>Restaurants</div>
+          <div class="industry-card"><span>⌂</span>Finance</div>
+          <div class="industry-card"><span>▦</span>Enterprise</div>
         </div>
       </section>
 
@@ -156,14 +319,39 @@
         <div class="why-copy">
           <p class="eyebrow">Why choose Vyntrix</p>
           <h2>Your success is<br />our mission</h2>
-          <p>We don't just build software. We build relationships and long-term solutions.</p>
-          <a class="button button-small" href="#contact">Know more about us <span aria-hidden="true">→</span></a>
+          <p>
+            We don't just build software. We build relationships and long-term
+            solutions.
+          </p>
+          <a class="button button-small" href="#contact"
+            >Know more about us <span aria-hidden="true">→</span></a
+          >
         </div>
         <div class="value-grid">
-          <article class="value-card"><span>✦</span><h3>Performance first</h3><p>Optimized solutions for speed, scalability, and high performance.</p></article>
-          <article class="value-card"><span>✳</span><h3>Secure &amp; reliable</h3><p>Security is built into every solution from the ground up.</p></article>
-          <article class="value-card"><span>◈</span><h3>Fast delivery</h3><p>Agile process and modern tools for on-time delivery.</p></article>
-          <article class="value-card"><span>✧</span><h3>Innovation driven</h3><p>We explore, innovate, and implement the best technology for you.</p></article>
+          <article class="value-card">
+            <span>✦</span>
+            <h3>Performance first</h3>
+            <p>
+              Optimized solutions for speed, scalability, and high performance.
+            </p>
+          </article>
+          <article class="value-card">
+            <span>✳</span>
+            <h3>Secure &amp; reliable</h3>
+            <p>Security is built into every solution from the ground up.</p>
+          </article>
+          <article class="value-card">
+            <span>◈</span>
+            <h3>Fast delivery</h3>
+            <p>Agile process and modern tools for on-time delivery.</p>
+          </article>
+          <article class="value-card">
+            <span>✧</span>
+            <h3>Innovation driven</h3>
+            <p>
+              We explore, innovate, and implement the best technology for you.
+            </p>
+          </article>
         </div>
       </section>
 
@@ -172,8 +360,13 @@
         <div class="banner-copy">
           <p class="eyebrow">Have an idea?</p>
           <h2>Let's build something<br />extraordinary together</h2>
-          <p>Whether you have a project in mind or just want to explore ideas, we're here to turn your vision into reality.</p>
-          <a class="button" href="mailto:hello@vyntrix.com">Start your project <span aria-hidden="true">→</span></a>
+          <p>
+            Whether you have a project in mind or just want to explore ideas,
+            we're here to turn your vision into reality.
+          </p>
+          <a class="button" href="mailto:hello@vyntrix.com"
+            >Start your project <span aria-hidden="true">→</span></a
+          >
         </div>
         <div class="banner-rocket" aria-hidden="true">↗</div>
       </section>
@@ -182,16 +375,54 @@
     <footer class="site-footer page-width">
       <div class="footer-brand">
         <a class="brand" href="#home" aria-label="Vyntrix home">
-          <svg class="brand-mark" viewBox="0 0 42 36" aria-hidden="true"><path d="M1 4h12l14 21H15L1 4Z" fill="currentColor" /><path d="M19 4h22L26 27H14l13-18h-8V4Z" fill="#45b7ff" /><path d="m18 29 5-7h13l-5 7H18Z" fill="#197cff" /></svg>
-          <span class="brand-type"><strong>VYNTRIX</strong><small>TECHNOLOGIES</small></span>
+          <svg class="brand-mark" viewBox="0 0 42 36" aria-hidden="true">
+            <path d="M1 4h12l14 21H15L1 4Z" fill="currentColor" />
+            <path d="M19 4h22L26 27H14l13-18h-8V4Z" fill="#45b7ff" />
+            <path d="m18 29 5-7h13l-5 7H18Z" fill="#197cff" />
+          </svg>
+          <span class="brand-type"
+            ><strong>VYNTRIX</strong><small>TECHNOLOGIES</small></span
+          >
         </a>
-        <p>Building intelligent digital solutions and innovative products that help businesses grow and succeed.</p>
+        <p>
+          Building intelligent digital solutions and innovative products that
+          help businesses grow and succeed.
+        </p>
       </div>
-      <div class="footer-column"><h3>Company</h3><a href="#about">About us</a><a href="#contact">Careers</a><a href="#about">Our team</a><a href="#contact">Blog</a></div>
-      <div class="footer-column"><h3>Services</h3><a href="#services">Web development</a><a href="#services">Software development</a><a href="#services">Mobile apps</a><a href="#services">Cloud solutions</a></div>
-      <div class="footer-column"><h3>Products</h3><a href="#products">DevConnect</a><a href="#products">Vyntrix AI</a><a href="#products">Vyntrix Cloud</a><a href="#products">Vyntrix CRM</a></div>
-      <div class="footer-column footer-newsletter"><h3>Stay in the loop</h3><p>Get occasional notes on what we're building.</p><a class="button button-small" href="mailto:hello@vyntrix.com">Get in touch <span aria-hidden="true">→</span></a></div>
-      <div class="footer-bottom"><span>© <span id="year"></span> Vyntrix Technologies. All rights reserved.</span><span><a href="#contact">Privacy policy</a><a href="#contact">Terms &amp; conditions</a></span></div>
+      <div class="footer-column">
+        <h3>Company</h3>
+        <a href="#about">About us</a><a href="#contact">Careers</a
+        ><a href="#about">Our team</a><a href="#contact">Blog</a>
+      </div>
+      <div class="footer-column">
+        <h3>Services</h3>
+        <a href="#services">Web development</a
+        ><a href="#services">Software development</a
+        ><a href="#services">Mobile apps</a
+        ><a href="#services">Cloud solutions</a>
+      </div>
+      <div class="footer-column">
+        <h3>Products</h3>
+        <a href="#products">DevConnect</a><a href="#products">Vyntrix AI</a
+        ><a href="#products">Vyntrix Cloud</a
+        ><a href="#products">Vyntrix CRM</a>
+      </div>
+      <div class="footer-column footer-newsletter">
+        <h3>Stay in the loop</h3>
+        <p>Get occasional notes on what we're building.</p>
+        <a class="button button-small" href="mailto:hello@vyntrix.com"
+          >Get in touch <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="footer-bottom">
+        <span
+          >© <span id="year"></span> Vyntrix Technologies. All rights
+          reserved.</span
+        ><span
+          ><a href="#contact">Privacy policy</a
+          ><a href="#contact">Terms &amp; conditions</a></span
+        >
+      </div>
     </footer>
   </body>
 </html>
